@@ -150,27 +150,47 @@ def handle_chat(user_input, state):
             return "✅ Thank you! Your responses are recorded.\n\nOur team will contact you soon.", state
 
     return "⚠️ Something went wrong.", state
-
 # ------------------ UI ------------------
 st.title("🤖 TalentScout Hiring Assistant")
 
-# Display chat
-for sender, msg in st.session_state.chat:
-    if sender == "You":
-        st.markdown(f"🧑 **You:** {msg}")
-    else:
-        st.markdown(f"🤖 **Bot:** {msg}")
+# 🎯 If interview is completed → show closing screen
+if st.session_state.state["step"] == "end":
+    st.success("✅ Interview Completed Successfully!")
 
-# Input box (linked to session state)
-st.text_input("Type your answer...", key="user_input", on_change=submit_input)
+    st.markdown("""
+    ### 🎉 Thank You for Applying!
 
+    Your responses have been recorded successfully.  
+    Our team will review your profile and contact you soon.
 
-# Auto start
-if not st.session_state.chat:
-    reply, st.session_state.state = handle_chat("", st.session_state.state)
-    st.session_state.chat.append(("Bot", reply))
-    st.rerun()
+    🚀 Good luck!
+    """)
 
+    # Optional restart button
+    if st.button("🔄 Start New Interview"):
+        st.session_state.state = get_initial_state()
+        st.session_state.chat = []
+        st.session_state.user_input = ""
+        st.rerun()
+
+else:
+    # ------------------ NORMAL CHAT UI ------------------
+
+    # Display chat
+    for sender, msg in st.session_state.chat:
+        if sender == "You":
+            st.markdown(f"🧑 **You:** {msg}")
+        else:
+            st.markdown(f"🤖 **Bot:** {msg}")
+
+    # Input box (only active if NOT finished)
+    st.text_input("Type your answer...", key="user_input", on_change=submit_input)
+
+    # Auto start
+    if not st.session_state.chat:
+        reply, st.session_state.state = handle_chat("", st.session_state.state)
+        st.session_state.chat.append(("Bot", reply))
+        st.rerun()
 
 # import gradio as gr
 # from state_manager import get_initial_state

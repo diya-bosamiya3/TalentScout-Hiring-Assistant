@@ -207,5 +207,71 @@
             }
         ],
         "timestamp": "2026-04-06 12:02:28.565273"
+    },
+    {
+        "id": "e8eea75a-ea78-49dc-bd16-237be659ebda",
+        "name": "Diya!!",
+        "email": "diya@gmail.com",
+        "phone": "8887752364",
+        "experience": "3 months",
+        "role": "AI Engineer",
+        "location": "Ahmedabad",
+        "tech_stack": "Python,Django",
+        "questions_and_answers": [
+            {
+                "question": "Explain how Python's `__init__` method works and its purpose in a class.",
+                "answer": "It is used in constructor "
+            },
+            {
+                "question": "Describe the difference between a list comprehension and a generator expression in Python.",
+                "answer": "List comp makes the space complezity simpler"
+            },
+            {
+                "question": "How would you handle and log exceptions in a Python script to ensure the program continues running?",
+                "answer": "by using try except finally "
+            },
+            {
+                "question": "How would you define a Django model to represent a blog post with fields for title, content, and publication date?",
+                "answer": "by making  a model"
+            },
+            {
+                "question": "Explain how Django's ORM can be used to perform a JOIN between two models, such as a `User` and `Profile`.",
+                "answer": "user means the name of table"
+            }
+        ],
+        "timestamp": "2026-04-06 12:49:58.444451"
+    },
+    {
+        "id": "b680d06b-5a46-420f-b49f-e5fc6079fc00",
+        "name": "Mishti Sharma",
+        "email": "mishit@gmail.com",
+        "phone": "55522336145",
+        "experience": "5 months",
+        "role": "Python Developer",
+        "location": "Ahmedabad",
+        "tech_stack": "Python, FastAPI",
+        "questions_and_answers": [
+            {
+                "question": "Explain how to use list comprehensions to transform a list of numbers into their squares.",
+                "answer": "it is used to start a for loop in one line with helps in space complexity and time complexity"
+            },
+            {
+                "question": "What is the purpose of the `__init__` method in a Python class, and when is it called?",
+                "answer": "it is used in constructor to automatically run the specific function"
+            },
+            {
+                "question": "Describe the difference between a shallow copy and a deep copy in Python.",
+                "answer": "shallow copy does make changsd in the orignal one while deep copy dont"
+            },
+            {
+                "question": "How does FastAPI handle request validation based on Pydantic models?",
+                "answer": "by writing models"
+            },
+            {
+                "question": "What is the purpose of the `Depends` injection system in FastAPI, and how does it work?",
+                "answer": "idk"
+            }
+        ],
+        "timestamp": "2026-04-06 13:08:56.956692"
     }
 ]
