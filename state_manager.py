@@ -15,5 +15,6 @@ def get_initial_state():
         },
         "questions": [],
         "answers": [],
-        "current_question_index": 0
+        "current_question_index": 0,
+        "saved": False 
     }

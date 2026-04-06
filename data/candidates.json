@@ -1,1 +1,211 @@
-[]
+[
+    {
+        "id": "9f4d6423-9da5-44b0-9f0a-ff7c7dbb54a7",
+        "name": "Shruti",
+        "email": "shruti12@gmail.com",
+        "phone": "7825413690",
+        "experience": "5",
+        "role": "HR",
+        "location": "Jetpur",
+        "tech_stack": "IT Recruiter, Communication Skill",
+        "questions_and_answers": [
+            {
+                "question": "Technology: IT Recruiter",
+                "answer": "okay"
+            },
+            {
+                "question": "- How do you assess a candidate's technical skills during the screening process?",
+                "answer": "i will See their skills projects or either call them and try to note how they speak"
+            },
+            {
+                "question": "- What strategies do you use to identify passive candidates in the IT field?",
+                "answer": "By asking questions about their project and thecnology"
+            },
+            {
+                "question": "- Describe a time when you successfully filled a hard-to-fill IT role. What steps did you take?",
+                "answer": "it was about 3 months ago"
+            },
+            {
+                "question": "Technology: Communication Skill",
+                "answer": "ok"
+            },
+            {
+                "question": "- How do you ensure clear communication between technical teams and non-technical stakeholders?",
+                "answer": "by understanding the topic"
+            },
+            {
+                "question": "- Can you provide an example of how you resolve a misunderstanding between team members with different technical backgrounds?",
+                "answer": "by making them talk about the problems and communicating clearly"
+            },
+            {
+                "question": "- How do you tailor your communication style when presenting a technical issue to executives versus your development team?",
+                "answer": "oh"
+            },
+            {
+                "question": "Technology: IT Recruiter",
+                "answer": "ok"
+            },
+            {
+                "question": "- What steps do you take to evaluate a candidate's technical expertise during a screening interview?",
+                "answer": "kox"
+            },
+            {
+                "question": "- How do you identify and attract passive IT candidates to new opportunities?",
+                "answer": "dflr"
+            },
+            {
+                "question": "- Describe a process for matching a candidate's skill set to a specific technical role.",
+                "answer": "rrt"
+            },
+            {
+                "question": "Technology: Communication Skill",
+                "answer": "dd"
+            },
+            {
+                "question": "- How would you explain a complex technical issue to a non-technical stakeholder?",
+                "answer": "rdfr"
+            },
+            {
+                "question": "- Provide an example of how you resolved a miscommunication in a technical team.",
+                "answer": "grfg"
+            },
+            {
+                "question": "- What techniques do you use to ensure clarity in written communication about technical projects?",
+                "answer": "rg"
+            }
+        ],
+        "timestamp": "2026-04-06 11:41:53.590030"
+    },
+    {
+        "id": "d52ea274-84d9-4bf8-aa65-d727a308195a",
+        "name": "Tanish",
+        "email": "tani@gmail.com",
+        "phone": "778863254190",
+        "experience": "5",
+        "role": "AI ML Intern",
+        "location": "Ahmedabad",
+        "tech_stack": "Python, Flask",
+        "questions_and_answers": [
+            {
+                "question": "How would you use list comprehensions to create a new list from an existing one by filtering out even numbers?",
+                "answer": "list comprehention is used for space complexity it starts and ends the for loop in one line itself"
+            },
+            {
+                "question": "Explain the difference between mutable and immutable data types in Python. Provide examples of each.",
+                "answer": "mutable means it can change  like list while immutable means it does not change like tuple"
+            },
+            {
+                "question": "How does Python\u2019s `with` statement work, and when would you use it?",
+                "answer": "it is used in context manager for starting and closing of file without writing seperate code"
+            },
+            {
+                "question": "Describe how you would set up a route in Flask to handle POST requests and extract JSON data from the request body.",
+                "answer": "Post.route"
+            },
+            {
+                "question": "How does Flask manage request context and application context, and why are they important?",
+                "answer": "idk"
+            }
+        ],
+        "timestamp": "2026-04-06 11:52:39.400466"
+    },
+    {
+        "id": "d52ea274-84d9-4bf8-aa65-d727a308195a",
+        "name": "Tanish",
+        "email": "tani@gmail.com",
+        "phone": "778863254190",
+        "experience": "5",
+        "role": "AI ML Intern",
+        "location": "Ahmedabad",
+        "tech_stack": "Python, Flask",
+        "questions_and_answers": [
+            {
+                "question": "How would you use list comprehensions to create a new list from an existing one by filtering out even numbers?",
+                "answer": "list comprehention is used for space complexity it starts and ends the for loop in one line itself"
+            },
+            {
+                "question": "Explain the difference between mutable and immutable data types in Python. Provide examples of each.",
+                "answer": "mutable means it can change  like list while immutable means it does not change like tuple"
+            },
+            {
+                "question": "How does Python\u2019s `with` statement work, and when would you use it?",
+                "answer": "it is used in context manager for starting and closing of file without writing seperate code"
+            },
+            {
+                "question": "Describe how you would set up a route in Flask to handle POST requests and extract JSON data from the request body.",
+                "answer": "Post.route"
+            },
+            {
+                "question": "How does Flask manage request context and application context, and why are they important?",
+                "answer": "idk"
+            }
+        ],
+        "timestamp": "2026-04-06 11:52:43.355363"
+    },
+    {
+        "id": "d52ea274-84d9-4bf8-aa65-d727a308195a",
+        "name": "Tanish",
+        "email": "tani@gmail.com",
+        "phone": "778863254190",
+        "experience": "5",
+        "role": "AI ML Intern",
+        "location": "Ahmedabad",
+        "tech_stack": "Python, Flask",
+        "questions_and_answers": [
+            {
+                "question": "How would you use list comprehensions to create a new list from an existing one by filtering out even numbers?",
+                "answer": "list comprehention is used for space complexity it starts and ends the for loop in one line itself"
+            },
+            {
+                "question": "Explain the difference between mutable and immutable data types in Python. Provide examples of each.",
+                "answer": "mutable means it can change  like list while immutable means it does not change like tuple"
+            },
+            {
+                "question": "How does Python\u2019s `with` statement work, and when would you use it?",
+                "answer": "it is used in context manager for starting and closing of file without writing seperate code"
+            },
+            {
+                "question": "Describe how you would set up a route in Flask to handle POST requests and extract JSON data from the request body.",
+                "answer": "Post.route"
+            },
+            {
+                "question": "How does Flask manage request context and application context, and why are they important?",
+                "answer": "idk"
+            }
+        ],
+        "timestamp": "2026-04-06 11:53:07.728258"
+    },
+    {
+        "id": "d52ea274-84d9-4bf8-aa65-d727a308195a",
+        "name": "Tanish",
+        "email": "tani@gmail.com",
+        "phone": "778863254190",
+        "experience": "5",
+        "role": "AI ML Intern",
+        "location": "Ahmedabad",
+        "tech_stack": "Python, Flask",
+        "questions_and_answers": [
+            {
+                "question": "How would you use list comprehensions to create a new list from an existing one by filtering out even numbers?",
+                "answer": "list comprehention is used for space complexity it starts and ends the for loop in one line itself"
+            },
+            {
+                "question": "Explain the difference between mutable and immutable data types in Python. Provide examples of each.",
+                "answer": "mutable means it can change  like list while immutable means it does not change like tuple"
+            },
+            {
+                "question": "How does Python\u2019s `with` statement work, and when would you use it?",
+                "answer": "it is used in context manager for starting and closing of file without writing seperate code"
+            },
+            {
+                "question": "Describe how you would set up a route in Flask to handle POST requests and extract JSON data from the request body.",
+                "answer": "Post.route"
+            },
+            {
+                "question": "How does Flask manage request context and application context, and why are they important?",
+                "answer": "idk"
+            }
+        ],
+        "timestamp": "2026-04-06 12:02:28.565273"
+    }
+]
